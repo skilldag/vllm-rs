@@ -1,0 +1,13 @@
+[package]
+name = "vllm-engine"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+vllm-device = { path = "../vllm-device" }
+vllm-kernels = { path = "../vllm-kernels" }
+vllm-model = { path = "../vllm-model" }
+rand = "0.8"
+thiserror = { workspace = true }

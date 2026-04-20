@@ -1,0 +1,12 @@
+[package]
+name = "vllm-scheduler"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+vllm-engine = { path = "../vllm-engine" }
+tokio = { workspace = true }
+thiserror = { workspace = true }
+uuid = { version = "1", features = ["v4"] }

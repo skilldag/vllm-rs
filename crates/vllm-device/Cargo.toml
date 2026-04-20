@@ -1,0 +1,12 @@
+[package]
+name = "vllm-device"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+vllm-core = { path = "../vllm-core" }
+libc = "0.2"
+thiserror = { workspace = true }
+anyhow = { workspace = true }

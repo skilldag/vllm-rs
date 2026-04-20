@@ -1,0 +1,11 @@
+[package]
+name = "vllm-serving"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+vllm-scheduler = { path = "../vllm-scheduler" }
+vllm-model = { path = "../vllm-model" }
+vllm-engine = { path = "../vllm-engine" }
+serde = { workspace = true }
+serde_json = "1"

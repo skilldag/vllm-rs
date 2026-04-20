@@ -1,0 +1,19 @@
+[package]
+name = "vllm-model"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+vllm-device = { path = "../vllm-device" }
+vllm-kernels = { path = "../vllm-kernels" }
+serde = { workspace = true }
+serde_json = "1"
+safetensors = "0.4"
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3"

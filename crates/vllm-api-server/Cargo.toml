@@ -1,0 +1,16 @@
+[package]
+name = "vllm-api-server"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "vllm-server"
+path = "src/main.rs"
+
+[dependencies]
+vllm-serving = { path = "../vllm-serving" }
+vllm-scheduler = { path = "../vllm-scheduler" }
+tokio = { workspace = true, features = ["full"] }
+clap = { version = "4", features = ["derive"] }

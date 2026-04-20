@@ -1,0 +1,15 @@
+[package]
+name = "vllm-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_yaml = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = "0.3"
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tokio = { workspace = true }
